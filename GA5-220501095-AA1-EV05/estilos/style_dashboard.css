@@ -1,0 +1,87 @@
+body, html {           
+    background: linear-gradient(#42b2f3, #faf8f6);
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px; /* límite en pantallas muy grandes */
+  margin: 0 auto; /* centra horizontalmente */
+  padding: 20px;
+}
+
+.card {
+  background: #fff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  min-height: auto;   
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.card img {
+  max-width: 60%;   
+  height: auto;
+  margin: 0 auto 15px;
+}
+
+.container_header {
+  text-align: center;
+  padding: 20px;
+}
+
+.breadcrumb {
+  background: #f8f9fa; 
+  display: flex;
+  justify-content: center; 
+}
+
+.breadcrumb-item a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 40px;
+}
+
+.container_header {
+  text-align: center;
+  margin-top: 60px; 
+  text-shadow: black;
+}
+
+.imagen_responsive{
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.botones{
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.botones button {
+  background-color: rgb(255, 255, 255, 0.5);       
+  border: 3px solid #000;       
+  border-radius: 10px;           
+  padding: 20px 40px;            
+  font-size: 50px;               
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+.botones button:hover {
+  background-color: rgba(255, 255, 255, 0.9); 
+  transform: scale(1.05);
+}
